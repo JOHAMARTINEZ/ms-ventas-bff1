@@ -19,7 +19,5 @@ public class InitTransaction {
     @JsonProperty("return_url")
     private String returnUrl;
 
-    /*
 
-     */
 }
